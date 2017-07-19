@@ -1,5 +1,3 @@
-#1. Submitting an Article
-
 Janeway makes it quite easy to submit an article, with a simple registration and a clean article submission and tracking system.
 
 ###### 1.1 Registering an Account
