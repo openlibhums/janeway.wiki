@@ -1,5 +1,4 @@
-#
-Admin - Backups
+# Admin - Backups
 
 You can run backups manually, by dumping out the relevent database and copying the files directory or, alternatively you can use the builtin backup command which has options of moving a zip file to a target location or uploading it into a S3 bucket.
 
