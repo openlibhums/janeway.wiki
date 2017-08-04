@@ -5,9 +5,9 @@ The following is for Debian/Ubuntu-based systems (16.04).
 
     `sudo apt-get install libxml2-dev libxslt1-dev python3-dev zlib1g-dev lib32z1-dev libffi-dev libssl-dev libjpeg-dev libmysqlclient-dev`
 
-3. From the project src directory run the following to install python dependencies:
+3. From the project root directory run the following to install python dependencies:
 
-    `pip install -r requirements.txt`
+    `pip3 install -r requirements.txt`
 
 4. Copy the example settings file: `cp src/core/example_settings.py src/core/settings.py`
 5. Update settings.py for your env (database login etc.) and setup your database. This must support utf8_mb4. For MySQL installs, use the following CREATE command: `CREATE DATABASE janeway CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci;`
