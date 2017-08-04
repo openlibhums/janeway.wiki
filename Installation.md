@@ -11,8 +11,7 @@ The following is for Debian/Ubuntu-based systems (16.04).
 
 4. Copy the example settings file: `cp src/core/example_settings.py src/core/settings.py`
 5. Update settings.py for your env (database login etc.) and setup your database. This must support utf8_mb4. For MySQL installs, use the following CREATE command: `CREATE DATABASE janeway CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci;`
-6. From inside the src directory run the migrate command `python3 manage.py migrate`.
-7. From inside the src directory, run the installer `python3 manage.py install_janeway` and follow the on screen instructions.
+8. From inside the src directory, run the installer `python3 manage.py install_janeway` and follow the on screen instructions.
 
     > Please answer the following questions.
 
@@ -30,4 +29,4 @@ The following is for Debian/Ubuntu-based systems (16.04).
 
 Press CTRL+C once you have added as many journals as you want.
 
-8. Once the command line installer is complete you can complete the setup process by directing your browser to: http://yourfirstjournal.com/install/
+9. Once the command line installer is complete you can complete the setup process by directing your browser to: http://yourfirstjournal.com/install/
