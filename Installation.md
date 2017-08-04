@@ -28,4 +28,6 @@ The following is for Debian/Ubuntu-based systems (16.04).
 
     > Journal #1 domain: journal.press.com
 
+Press CTRL+C once you have added as many journals as you want.
+
 8. Once the command line installer is complete you can complete the setup process by directing your browser to: http://yourfirstjournal.com/install/
