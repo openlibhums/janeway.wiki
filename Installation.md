@@ -9,9 +9,9 @@ The following is for Debian/Ubuntu-based systems (16.04).
 
     `pip install -r requirements.txt`
 
-4. Copy the example settings file: `cp core/example_settings.py core/settings.py`
+4. Copy the example settings file: `cp src/core/example_settings.py src/core/settings.py`
 5. Update settings.py for your env (database login etc.) and setup your database, must support utf8_mb4.
-6. Run the installer `python3 manage.py install_janeway` and follow the on screen instructions.
+6. From inside the src directory, run the installer `python3 manage.py install_janeway` and follow the on screen instructions.
 
     > Please answer the following questions.
 
