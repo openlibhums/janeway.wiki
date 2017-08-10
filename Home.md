@@ -12,6 +12,12 @@ Technology
 Janeway is written in Python 3 and utilises the Django framework. Django is a web application framework that was originally developed for the publishing industry, it has a very well established community and best practice. This means that a large number of developers will have come across the structure that Janeway uses.
 Acknowledgements
 
+# Active Janeway Installations
+
+- https://www.openlibhums.org/
+- https://ijwwe.uwp.co.uk/
+- https://dandelionjournal.org/
+
 The Janeway team would like the thank the following people who assisted with the development of this platform:
 
     Ryan Gittings - Design Work
