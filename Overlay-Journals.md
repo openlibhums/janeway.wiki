@@ -1,4 +1,3 @@
-# Janeway and Overlay Journals
 Janeway supports remote articles that are not stored locally on the server with the use of the [Back Content Plugin](https://github.com/BirkbeckCTP/back_content). 
 
 You can generate a remote article in the same fashion as a normal back content upload:
