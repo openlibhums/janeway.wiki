@@ -13,7 +13,7 @@
 - [[Overlay Journals|Overlay-Journals]]
 
 ## Developer Guides
-- [[Settings Guide|Settings]]
+- [[Updating Janeway|Updating-Janeway]]
 - Theming
   - [[Theme Middleware|Theme-Middleware]]
   - [[Creating a Theme|Creating-a-Theme]]
