@@ -3,6 +3,8 @@
 - [[Instructions - Debian|Installation]]
 - [[Instructions - Mac|Installation---Mac]]
 - [[Settings Guide|Settings]]
+- [[Configuring a Press|Configuring-a-Press]]
+- [[Configuring a Journal|Counfiguring-a-Journal]]
 
 #### Using Janeway
 - [[Submitting an Article|1.-Submitting-an-Article]]
@@ -14,6 +16,14 @@
 - [[Settings Guide|Settings]]
 - Theming
   - [[Theme Middleware|Theme-Middleware]]
+  - [[Creating a Theme|Creating-a-Theme]]
+- Plugins
+  - [[Plugin Framework|Plugin-Framework]]
+  - [[Building a Plugin|Building-a-Plugin]]
+  - [[Homepage Elements|Homepage-Elements]]
+- [[ORCiD|ORCID]]
 - [[Backups|Backups]]
-- [[Multi Tenancy|Path-Based-Journals]]
+- [[Multi Tenancy|Multi-Tenancy]]
+- [[Other Middleware|Other-Middleware]]
+- [[Context Processors|Context-Processors]]
 
