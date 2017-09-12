@@ -26,6 +26,6 @@
 - [[Similarity Check|Similarity-Check]]
 - [[Backups|Backups]]
 - [[Multi Tenancy|Multi-Tenancy]]
-- [[Other Middleware|Other-Middleware]]
+- [[Other Middleware|Middleware]]
 - [[Context Processors|Context-Processors]]
 
