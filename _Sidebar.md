@@ -21,6 +21,7 @@
   - [[Plugin Framework|Plugin-Framework]]
   - [[Building a Plugin|Building-a-Plugin]]
   - [[Homepage Elements|Homepage-Elements]]
+- [[Cron|Cron]]
 - [[ORCiD|ORCID]]
 - [[Crossref|Crossref]]
 - [[Similarity Check|Similarity-Check]]
