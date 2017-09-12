@@ -19,4 +19,4 @@ python3 src/manage.py build_assets
 python3 src/manage.py collectstatic --no-input
 python3 src/manage.py sync_settings_to_journals
 ```
-Backup is not required, but recommended highly. Note that the backup shell script calls these in this order.
+Backup is not required, but recommended highly. Note that the update shell script calls these in this order.
