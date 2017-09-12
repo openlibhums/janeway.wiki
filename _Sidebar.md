@@ -22,6 +22,7 @@
   - [[Building a Plugin|Building-a-Plugin]]
   - [[Homepage Elements|Homepage-Elements]]
 - [[ORCiD|ORCID]]
+- [[Similarity Check|Similarity-Check]]
 - [[Backups|Backups]]
 - [[Multi Tenancy|Multi-Tenancy]]
 - [[Other Middleware|Other-Middleware]]
