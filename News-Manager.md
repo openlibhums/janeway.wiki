@@ -17,4 +17,4 @@ A news item consists of the following fields:
 - Image File (an image file displayed at the top of the news item with text overlays)
 - Tags (A tagit field, type tags and press enter between them, tags can have more than one actual word)
 
-News items can be displayed on the carousel by altering the [[Homepage Elements|Homepage-Elements]] configuration.
+News items can be displayed on the carousel and listed on the homepage by altering the [[Homepage Elements|Homepage-Elements]] configuration. News items are available at /news/ and can be filtered by tags /news/tag/Tag/
