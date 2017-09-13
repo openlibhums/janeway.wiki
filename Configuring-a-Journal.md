@@ -18,30 +18,32 @@ When you first install a journal you will be taken to a page called "Next Steps"
  In addition you have access to the following:
 
 #### Settings
- - Submission Settings - controls the submission platform.
- - Review Settings
- - [[Crossref Settings|Crossref]]
- - [[Crosscheck Settings|Similarity-Check]]
- - All Settings - A simple listing of every setting available in Janeway
+- [[Journal Settings|Journal-Settings]]
+- [[Journal Home Settings|Homepage-Elements]]
+- [[Submission Settings|Submission-Settings]] - controls the submission platform.
+- [[Review Settings|Review-Settings]]
+- [[Crossref Settings|Crossref]]
+- [[Crosscheck Settings|Similarity-Check]]
+- All Settings - A simple listing of every setting available in Janeway
 
- #### Managers
- - [[Content Manager|Content-Manager]]
- - [[News Manager|News-Manager]]
- - [[Article Images|Article-Images]]
- - [[Issue Manager|Issue-Manager]]
- - [[Contacts|Contacts]]
- - [[Editorial Team|Editorial-Team]]
- - [[Review Forms|Review-Forms]]
- - [[Sections|Sections]]
- - [[Additional Submission Fields|Submission-Fields]]
+#### Managers
+- [[Content Manager|Content-Manager]]
+- [[News Manager|News-Manager]]
+- [[Article Images|Article-Images]]
+- [[Issue Manager|Issue-Manager]]
+- [[Contacts|Contacts]]
+- [[Editorial Team|Editorial-Team]]
+- [[Review Forms|Review-Forms]]
+- [[Sections|Sections]]
+- [[Additional Submission Fields|Submission-Fields]]
 
- #### Auth
- - [[Users|Users]]
- - Inactive Users
- - [[Roles|Roles]]
- - Authenticated Users
+#### Auth
+- [[Users|Users]]
+- Inactive Users
+- [[Roles|Roles]]
+- Authenticated Users
 
- #### Cache, Cron & Emails
- - Clear Cache
- - [[Scheduled Reminders|Scheduled-Reminders]]
- - Email Templates
+#### Cache, Cron & Emails
+- Clear Cache
+- [[Scheduled Reminders|Scheduled-Reminders]]
+- Email Templates
