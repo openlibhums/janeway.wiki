@@ -4,7 +4,7 @@
 - [[Instructions - Mac|Installation---Mac]]
 - [[Settings Guide|Settings]]
 - [[Configuring a Press|Configuring-a-Press]]
-- [[Configuring a Journal|Counfiguring-a-Journal]]
+- [[Configuring a Journal|Configuring-a-Journal]]
 
 #### Using Janeway
 - [[Submitting an Article|1.-Submitting-an-Article]]
