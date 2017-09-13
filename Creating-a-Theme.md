@@ -4,7 +4,7 @@ We have tried to keep theming within Janway was easy as possible. To create a ne
   - assets
   - templates
   - __init__.py (Can be left blank)
-  build_assets.py
+  - build_assets.py
   
   
 - The assets folder should contain any static assets required to render the theme inc. CSS or JS.
