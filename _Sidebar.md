@@ -11,6 +11,16 @@
 - [[Reviewing an Article|2.-Reviewing-an-Article-(Editor)]]
 - [[Reviewing an Article|3.-Reviewing-an-Article-(Reviewer)]]
 - [[Overlay Journals|Overlay-Journals]]
+- [[Content Manager|Content-Manager]]
+- [[News Manager|News-Manager]]
+- [[Article Images|Article-Images]]
+- [[Issue Manager|Issue-Manager]]
+- [[Contacts|Contacts]]
+- [[Editorial Team|Editorial-Team]]
+- [[Review Forms|Review-Forms]]
+- [[Sections|Sections]]
+- [[Additional Submission Fields|Submission-Fields]]
+- [[Scheduled Reminders|Scheduled-Reminders]]
 
 ## Developer Guides
 - [[Updating Janeway|Updating-Janeway]]
@@ -30,3 +40,6 @@
 - [[Other Middleware|Middleware]]
 - [[Context Processors|Context-Processors]]
 
+ #### Auth
+ - [[Users|Users]]
+ - [[Roles|Roles]]
