@@ -1,5 +1,7 @@
 The article images manager allows you to upload three images for each article to improve their display:
 
+![](https://www.openlibhums.org/hosted_files/wiki/images_manager.png)
+
 1. Large Image File
   - This image must be landscape - Janeway will attempt to crop and resize this file but for best results it should be larger than 750px by 324px (aspect ratio of 125:54). This image is used when the article is appearing in the Carousel and across the top of the article page.
 
