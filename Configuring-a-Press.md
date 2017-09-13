@@ -1,0 +1,1 @@
+The press manager is available at pressdomain.com/manager/ if you are using domain multi-tenancy or yoursitedomain.com/press/manager/ if you are using path multi-tenancy.
