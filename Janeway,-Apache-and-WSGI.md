@@ -1,5 +1,13 @@
 This guide is a brief look at setting up Janeway with Apache and mod_wsgi in the live environment:
 
+**Note: you should not run this installer as root and will have to give the apache www-data user access to your folders inc .virtualenvs**
+
+```
+sudo chown -R youruser:www-data /path/to/janeway/
+&&
+sudo adduser www-data youruser
+```
+
 Install apache and mod_wsgi:
 
 `sudo apt-get install apache2 libapache2-mod-wsgi-py3`
