@@ -10,7 +10,7 @@ Go the to sites-avaialble directory:
 
 Add a new config file, you can call it whatever you want:
 
-`nano janeway.conf`
+`nano 000-janeway.conf`
 
 add the following:
 
@@ -53,6 +53,8 @@ add the following:
         CustomLog ${APACHE_LOG_DIR}/janeway.log vhost_combined env=!loopback
 </VirtualHost>
 ```
+You may have to disable 000-default.conf as we want janeway.conf to be the default and pick up domains.
+
 Then we need to edit the wsgi.py:
 
 ```
