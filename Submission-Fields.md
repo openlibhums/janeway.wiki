@@ -1,0 +1,1 @@
+The Submission Fields manager allows you to add arbitrary submission fields to the Submission information page in the submission platform. It works in a very similar manner to the review form manager, except that elements are not grouped by a form. See Review Form elements on the [[Review Forms|Review-Forms]] page.
