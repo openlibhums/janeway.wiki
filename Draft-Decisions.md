@@ -1,0 +1,1 @@
+The Draft Decisions workflow stops Section Editors from accepting an article and instead asks them to make a recommendation to the Senior Editor to approve. The Section Editor can draft an email that the Senior Editor can then edit and accept or decline.
