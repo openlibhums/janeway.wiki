@@ -10,6 +10,7 @@
 - [[Submitting an Article|1.-Submitting-an-Article]]
 - [[Reviewing an Article|2.-Reviewing-an-Article-(Editor)]]
 - [[Reviewing an Article|3.-Reviewing-an-Article-(Reviewer)]]
+- [[Draft Decisions Workflow|Draft-Decisions]]
 - [[Overlay Journals|Overlay-Journals]]
 - [[Content Manager|Content-Manager]]
 - [[News Manager|News-Manager]]
