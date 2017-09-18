@@ -32,6 +32,7 @@
   - [[Plugin Framework|Plugin-Framework]]
   - [[Building a Plugin|Building-a-Plugin]]
   - [[Homepage Elements|Homepage-Elements]]
+  - [[Template Hooks|Template Hooks]]
 - [[Cron|Cron]]
 - [[ORCiD|ORCID]]
 - [[Crossref|Crossref]]
