@@ -2,6 +2,14 @@ This guide is a brief look at setting up Janeway with Apache and mod_wsgi in the
 
 **Note: you should not run this installer as root and will have to give the apache www-data user access to your folders inc .virtualenvs**
 
+**Note: janeway must be at the root of your domain in apache if using path based domains, not at a pathway itself ie:
+
+janeway.example.com or example.com or testing.test.com
+
+not
+
+example.com/janeway/**
+
 ```
 sudo chown -R youruser:www-data /path/to/janeway/
 &&
