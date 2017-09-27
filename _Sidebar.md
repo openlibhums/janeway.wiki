@@ -34,6 +34,7 @@
   - [[Homepage Elements|Homepage-Elements]]
   - [[Template Hooks|Template Hooks]]
 - [[Cron|Cron]]
+- [[Email|Email]]
 - [[ORCiD|ORCID]]
 - [[Crossref|Crossref]]
 - [[Similarity Check|Similarity-Check]]
