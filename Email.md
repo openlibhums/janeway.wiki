@@ -1,4 +1,4 @@
-Email from web apps can be complex, we've attempted to keep it as simple as possible. All mail sent from your installation of Janeway is sent from a `from_address` setting that you can set via Journal Settings. This email address should be one that your email server has permission to send on behalf of. When a user triggers an email being sent, and they are logged in, that email will have a reply-to tagged so that even though the message is sent from `from_address` it will display that user's name and any replies to the message will come to them.
+Email from web apps can be complex, we've attempted to keep it as simple as possible. All mail sent from your journals is sent from a `from_address` setting that you can set via Journal Settings. This email address should be one that your email server has permission to send on behalf of. When a user triggers an email being sent, and they are logged in, that email will have a reply-to tagged so that even though the message is sent from `from_address` it will display that user's name and any replies to the message will come to them.
 
 We will detail two ways of setting up email with Janeway:
 
