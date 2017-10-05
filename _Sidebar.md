@@ -33,6 +33,7 @@
   - [[Building a Plugin|Building-a-Plugin]]
   - [[Homepage Elements|Homepage-Elements]]
   - [[Template Hooks|Template Hooks]]
+- [[Events|Events]]
 - [[Cron|Cron]]
 - [[Email|Email]]
 - [[ORCiD|ORCID]]
