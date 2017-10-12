@@ -14,9 +14,11 @@ The following is for Debian/Ubuntu-based systems (16.04).
 
 1. Install python3, pip3 & virtualevwrapper and create a project
 
-```sudo apt-get install python3 python3-pip python-pip virtualenvwrapper
+```
+sudo apt-get install python3 python3-pip python-pip virtualenvwrapper
 source /etc/bash_completion.d/virtualenvwrapper
-mkvirtualenv janeway -p /usr/bin/python3```
+mkvirtualenv janeway -p /usr/bin/python3
+```
 
 2. Install system dependencies. On Debian-based systems:
 
