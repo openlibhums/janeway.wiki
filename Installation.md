@@ -20,9 +20,15 @@ source /etc/bash_completion.d/virtualenvwrapper
 mkvirtualenv janeway -p /usr/bin/python3
 ```
 
-2. Install system dependencies. On Debian-based systems:
+2. Install system dependencies. 
+
+On Ubuntu systems:
 
     `sudo apt-get install libxml2-dev libxslt1-dev python3-dev zlib1g-dev lib32z1-dev libffi-dev libssl-dev libjpeg-dev libmysqlclient-dev`
+
+On Debian systems:
+
+`sudo apt-get install libxml2-dev libxslt1-dev python3-dev zlib1g-dev lib32z1-dev libffi-dev libssl-dev libjpeg-dev`
 
 3. From the project root directory run the following to install python dependencies:
 
