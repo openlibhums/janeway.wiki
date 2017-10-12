@@ -1,7 +1,8 @@
 [[Home|Home]]
 #### Installation
-- [[Instructions - Debian|Installation]]
-- [[Instructions - Mac|Installation---Mac]]
+- [[Instructions - Debian (Dev Install)|Installation]]
+- [[Instructions - Mac(Dev Install)|Installation---Mac]]
+- [[Apache and mod_wsgi (Server Install)|Janeway,-Apache-and-WSGI]]
 - [[Settings Guide|Settings]]
 - [[Configuring a Press|Configuring-a-Press]]
 - [[Configuring a Journal|Configuring-a-Journal]]
@@ -43,7 +44,6 @@
 - [[Multi Tenancy|Multi-Tenancy]]
 - [[Other Middleware|Middleware]]
 - [[Context Processors|Context-Processors]]
-- [[Apache and mod_wsgi|Janeway,-Apache-and-WSGI]]
 
  #### Auth
  - [[Users|Users]]
