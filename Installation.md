@@ -12,7 +12,12 @@ You should now setup your database and run the install command.
 
 The following is for Debian/Ubuntu-based systems (16.04).
 
-1. Install virtualevwrapper and create a project
+1. Install python3, pip3 & virtualevwrapper and create a project
+
+```sudo apt-get install python3 python3-pip python-pip virtualenvwrapper
+source /etc/bash_completion.d/virtualenvwrapper
+mkvirtualenv janeway -p /usr/bin/python3```
+
 2. Install system dependencies. On Debian-based systems:
 
     `sudo apt-get install libxml2-dev libxslt1-dev python3-dev zlib1g-dev lib32z1-dev libffi-dev libssl-dev libjpeg-dev libmysqlclient-dev`
