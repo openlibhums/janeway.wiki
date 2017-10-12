@@ -61,4 +61,6 @@ and follow the on screen instructions.
 
     > Journal #1 domain: journal.press.com
 
+If you are installing Janeway on a live server rather than on your local development environment its at this point you'll need to look at a webserver, Django is supported by Apache via mod_wsgi and with NGINX through a variety of tools. We have an [[Apache and mod_wsgi (Server Install)|Janeway,-Apache-and-WSGI]] guide.
+
 9. Once the command line installer is complete you can complete the setup process by directing your browser to: http://yourfirstjournal.com/install/
