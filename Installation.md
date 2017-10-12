@@ -31,7 +31,7 @@ mkvirtualenv janeway -p /usr/bin/python3
 4. Copy the example settings file: `cp src/core/example_settings.py src/core/settings.py`
 5. Update settings.py for your env (database login etc.) and setup your database. This must support utf8_mb4. For MySQL installs, use the following CREATE command: 
 
-    `CREATE DATABASE janeway CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci;`
+    `CREATE DATABASE janeway CHARACTER SET = utf8 COLLATE = utf8_general_ci;`
 
 8. From inside the src directory, run the installer 
 
