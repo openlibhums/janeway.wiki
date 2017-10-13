@@ -52,7 +52,7 @@ add the following:
         <Location />
         WSGIProcessGroup janeway
         </Location>
-        <Directory /path/to/janeway/src//src>
+        <Directory /path/to/janeway/src/>
                 <Files wsgi.py>
                         Require all granted
                 </Files>
