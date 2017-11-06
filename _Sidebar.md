@@ -2,6 +2,7 @@
 #### Installation
 - [[Instructions - Debian/Ubuntu (Dev Install)|Installation]]
 - [[Instructions - Mac (Dev Install)|Installation---Mac]]
+- [[Instructions - Windows (Dev Install)|Installtion-Windows]]
 - [[Apache and mod_wsgi (Server Install)|Janeway,-Apache-and-WSGI]]
 - [[Settings Guide|Settings]]
 - [[Configuring a Press|Configuring-a-Press]]
