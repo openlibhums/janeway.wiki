@@ -32,12 +32,12 @@ On Ubuntu systems:
 On Debian systems:
 `sudo apt-get install libxml2-dev libxslt1-dev python3-dev zlib1g-dev lib32z1-dev libffi-dev libssl-dev libjpeg-dev`
 
-3. From the project root directory run the following to install python dependencies:
+3. Clone the janeway repo to your local machine:
+`git clone https://github.com/BirkbeckCTP/janeway.git`
+
+4. From the project root directory run the following to install python dependencies:
 
     `pip3 install -r requirements.txt`
-
-4. Clone the janeway repo to your local machine:
-`git clone https://github.com/BirkbeckCTP/janeway.git`
 
 You should now proceed to "Database Setup and Final Installation", below.
 
