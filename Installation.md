@@ -10,7 +10,7 @@ Debian:
 
 This command has been tested in 14.04, 15.04 and 16.04
 
-You should now setup your database and run the install command.
+You should now jump to Number 4 in the manual install guide.
 
 # Manual Install
 
