@@ -1,2 +1,3 @@
-Installing apps like Janeway on Windows is not as easy as the likes of Ubuntu and MacOS but it is possible.
+If your version of Windows supports Hyper-V you may be able to use Docker to setup Janeway.
 
+Instructions will follow soon.
