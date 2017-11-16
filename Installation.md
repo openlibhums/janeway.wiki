@@ -10,7 +10,7 @@ Debian:
 
 This command has been tested in 14.04, 15.04 and 16.04
 
-You should now jump to Number 4 in the manual install guide.
+You should now proceed to "Database Setup and Final Installation", below.
 
 # Manual Install
 
@@ -36,12 +36,19 @@ On Debian systems:
 
     `pip3 install -r requirements.txt`
 
-4. Copy the example settings file: `cp src/core/example_settings.py src/core/settings.py`
-5. Update settings.py for your env (database login etc.) and setup your database. This must support utf8_mb4. For MySQL installs, use the following CREATE command: 
+4. Clone the janeway repo to your local machine:
+`git clone https://github.com/BirkbeckCTP/janeway.git`
+
+You should now proceed to "Database Setup and Final Installation", below.
+
+# Database Setup and Final Installation
+
+1. Copy the example settings file: `cp src/core/example_settings.py src/core/settings.py`
+2. Update settings.py for your env (database login etc.) and setup your database. This must support utf8_mb4. For MySQL installs, use the following CREATE command: 
 
     `CREATE DATABASE janeway CHARACTER SET = utf8 COLLATE = utf8_general_ci;`
 
-8. From inside the src directory, run the installer 
+3. From inside the src directory, run the installer 
 
     `python3 manage.py install_janeway` 
 
@@ -63,4 +70,4 @@ and follow the on screen instructions.
 
 If you are installing Janeway on a live server rather than on your local development environment its at this point you'll need to look at a webserver, Django is supported by Apache via mod_wsgi and with NGINX through a variety of tools. We have an [[Apache and mod_wsgi (Server Install)|Janeway,-Apache-and-WSGI]] guide.
 
-9. Once the command line installer is complete you can complete the setup process by directing your browser to: http://yourfirstjournal.com/install/
+4. Once the command line installer is complete you can complete the setup process by directing your browser to: http://yourfirstjournal.com/install/
