@@ -8,6 +8,7 @@ Janeway has 9 roles:
 - Reviewer
 - Section Editor
 - Typesetter
+- Proofreader
 
 #### Author
 The Author role allows users to submit articles and is assigned to all users automatically. It forces the display of the Articles listing on the Dashboard.
