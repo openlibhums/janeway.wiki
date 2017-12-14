@@ -48,7 +48,11 @@ You should now proceed to "Database Setup and Final Installation", below.
 
     `CREATE DATABASE janeway CHARACTER SET = utf8 COLLATE = utf8_general_ci;`
 
-3. From inside the src directory, run the installer 
+3. From inside the src directory, switch to the virtual environment:
+
+    `workon janeway` 
+
+4. Run the installer 
 
     `python3 manage.py install_janeway` 
 
