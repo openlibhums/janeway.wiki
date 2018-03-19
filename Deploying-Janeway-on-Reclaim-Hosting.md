@@ -1,3 +1,12 @@
 1. Setup your account with reclaim hosting (https://reclaimhosting.com/)
-2. Request that your account be moved to Kraftwerk (Frankfurt), this server already has Janeway's prerequisites installed on it
-3. Install... TBC
+2. Login to your Reclaim account over SSH
+3. Clone Janeway using the command `git clone https://github.com/BirkbeckCTP/janeway.git`
+![](https://www.openlibhums.org/hosted_files/wiki/terminal.png)
+4. Login to your Reclaim Cpanel and select `Setup Python App`
+![](https://www.openlibhums.org/hosted_files/wiki/python.png)
+5. Create a new python app using python version 3.5 similar to below (note: I cloned janeway into a folder called jw, if you cloned it directly it would be `janeway/src`):
+![](https://www.openlibhums.org/hosted_files/wiki/python2.png)
+6. After you have saved your new python app, edit the WSGI file location so it looks like `/home/martindev/jw/src/core/wsgi.py` then press restart. 
+![](https://www.openlibhums.org/hosted_files/wiki/wsgi.png)
+7. Copy the "command for entering virtual environment" and paste this into your terminal to activate virtualenv. If this command has worked you will see (jw/src:3.6) or similar before your username in the terminal like below:
+![](https://www.openlibhums.org/hosted_files/wiki/source.png)
