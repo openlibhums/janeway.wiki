@@ -10,3 +10,10 @@
 ![](https://www.openlibhums.org/hosted_files/wiki/wsgi.png)
 7. Copy the "command for entering virtual environment" and paste this into your terminal to activate virtualenv. If this command has worked you will see (jw/src:3.6) or similar before your username in the terminal like below:
 ![](https://www.openlibhums.org/hosted_files/wiki/source.png)
+8. Move into the janeway folder `cd jw/`
+9. Next we need to install requirements, we run `pip3 install -r requirements.txt` 
+![](https://www.openlibhums.org/hosted_files/wiki/pip.png)
+10. Now we need to create a MySQL database for Janeway to use. Reclaim has an interface for this, create a new database (remember the name you use) and then create and add a privileged user.
+![](https://www.openlibhums.org/hosted_files/wiki/sql1.png)
+![](https://www.openlibhums.org/hosted_files/wiki/sql2.png)
+![](https://www.openlibhums.org/hosted_files/wiki/sql3.png)
