@@ -36,4 +36,5 @@ DATABASES = {
 ```
 14. You should also set `DEFAULT_HOST = 'https://www.example.org'` to whatever the base host you used in the Python App setup was, for us that was `anoterdemo.janeway.systems` so `DEFAULT_HOST = 'https://anotherdemo.janeway.systems'`
 15. Open PHPMyAdmin from the cpanel menu, select the database you created and press the Operations button in the menu. Update the collation to `utf8_general_ci`
+
 ![](https://www.openlibhums.org/hosted_files/wiki/utf.png)
