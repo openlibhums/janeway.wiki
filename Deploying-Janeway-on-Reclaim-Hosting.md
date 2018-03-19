@@ -42,3 +42,4 @@ DATABASES = {
 16. From inside `jw/src/` run `python3 manage.py install_janeway` to begin the installation process.
 17. We now need to add symbolic links for the static assets, you will need to move into the root directory of the subdomain you are using, this can be found on the Subdomains page. The command looks like: `ln -s ~/jw/src/collected-static/ static`
 18. Open the install page as requested at the end of the install process.
+19. You should deploy Lets Encrypt certs for your subdomains to ensure they are secure.
