@@ -17,3 +17,20 @@
 ![](https://www.openlibhums.org/hosted_files/wiki/sql1.png)
 ![](https://www.openlibhums.org/hosted_files/wiki/sql2.png)
 ![](https://www.openlibhums.org/hosted_files/wiki/sql3.png)
+11. Move into the src folder `cd src/`
+12. Copy exmample_settings to settings `cp core/example_settings.py core/settings.py`
+![](https://www.openlibhums.org/hosted_files/wiki/settings.png)
+13. Edit the settings file and update the database credentials using the user and database you created above:
+```
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.mysql',
+        'NAME': 'martindev_jw',
+        'USER': 'martindev_jw',
+        'PASSWORD': 'the+password_you-created',
+        'HOST': 'localhost',
+        'PORT': '3306',
+        'OPTIONS': {'init_command': 'SET default_storage_engine=INNODB'},
+    }
+}
+```
