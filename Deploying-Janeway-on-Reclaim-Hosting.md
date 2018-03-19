@@ -34,3 +34,4 @@ DATABASES = {
     }
 }
 ```
+14. You should also set `DEFAULT_HOST = 'https://www.example.org'` to whatever the base host you used in the Python App setup was, for us that was `anoterdemo.janeway.systems` so `DEFAULT_HOST = 'https://anotherdemo.janeway.systems'`
