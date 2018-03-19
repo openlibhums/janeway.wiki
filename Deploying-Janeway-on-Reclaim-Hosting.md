@@ -1,3 +1,5 @@
+**This guide assumes you are following it continuously and does not repeat things like activating the virtualenvironment. If you stop following this guide half way through you may need to do so again.**
+
 1. Setup your account with reclaim hosting (https://reclaimhosting.com/)
 2. Login to your Reclaim account over SSH
 3. Clone Janeway using the command `git clone https://github.com/BirkbeckCTP/janeway.git`
