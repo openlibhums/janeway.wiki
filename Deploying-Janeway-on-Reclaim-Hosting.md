@@ -38,3 +38,4 @@ DATABASES = {
 15. Open PHPMyAdmin from the cpanel menu, select the database you created and press the Operations button in the menu. Update the collation to `utf8_general_ci`
 ![](https://www.openlibhums.org/hosted_files/wiki/utf.png)
 16. From inside `jw/src/` run `python3 manage.py install_janeway` to begin the installation process.
+17. Add a LetsEncrypt certificate for the domains you chose
