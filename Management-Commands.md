@@ -101,3 +101,18 @@ Janeway has numerous [Custom Management Commands](https://docs.djangoproject.com
 * Location: /src/utils/management/commands/
 * Usage: python3 manage.py generate_a_records server_ip_address (required)
 * Purpose: Outputs text A records for you to install in your DNS server
+
+### install_cron
+* Location: /src/utils/management/commands/
+* Usage: python3 manage.py install_cron --action (options: test or quiet)
+* Purpose: Installs cron tasks for Janeway
+
+### install_janeway
+* Location: /src/utils/management/commands/
+* Usage: python3 manage.py install_janeway
+* Purpose: Completes setup routines for Janeway
+
+### install_journal
+* Location: /src/utils/management/commands/
+* Usage: python3 manage.py install_journal --journal_name name --journal_code code --base_url www.example.org --delete
+* Purpose: Will setup a new journal using the given options, delete is set to True if present, otherwise it should be left it, if it is present a journal with the given code will be searched for and, if found, deleted, before setting up a fresh journal
