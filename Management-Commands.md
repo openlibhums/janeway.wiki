@@ -96,3 +96,8 @@ Janeway has numerous [Custom Management Commands](https://docs.djangoproject.com
 * Location: /src/utils/management/commands/
 * Usage: python3 manage.py doi_check journal_code (optional)
 * Purpose: Checks all minted DOIs to ensure they are resolving correctly, results of the command can be checked in the /reports/ app.
+
+### generate_a_records
+* Location: /src/utils/management/commands/
+* Usage: python3 manage.py generate_a_records server_ip_address (required)
+* Purpose: Outputs text A records for you to install in your DNS server
