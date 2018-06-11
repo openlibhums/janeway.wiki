@@ -77,7 +77,22 @@ Janeway has numerous [Custom Management Commands](https://docs.djangoproject.com
 * Usage: python3 manage.py backup
 * Purpose: Provides a full dump of the database and file structure in a zip file, inside src/temp/
 
-### backup
+### build_assets
 * Location: /src/utils/management/commands/
-* Usage: python3 manage.py backup
-* Purpose: Provides a full dump of the database and file structure in a zip file, inside src/temp/
+* Usage: python3 manage.py build_assets
+* Purpose: Executes build_assets modules for each of the themes installed
+
+### check_mailgun_stat
+* Location: /src/utils/management/commands/
+* Usage: python3 manage.py check_mailgun_stat
+* Purpose: Can be enabled/disabled in settings, if enabled contacts the Mailgin API to check delivery status of emails
+
+### check_settings_files
+* Location: /src/utils/management/commands/
+* Usage: python3 manage.py check_mailgun_stat
+* Purpose: 
+
+### doi_check
+* Location: /src/utils/management/commands/
+* Usage: python3 manage.py doi_check journal_code (optional)
+* Purpose: Checks all minted DOIs to ensure they are resolving correctly, results of the command can be checked in the /reports/ app.
