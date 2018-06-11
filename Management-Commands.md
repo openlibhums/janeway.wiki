@@ -1,24 +1,30 @@
 Janeway has numerous [Custom Management Commands](https://docs.djangoproject.com/en/1.11/howto/custom-management-commands/), here we will list them and give information about how to use them and what they do.
 
 [auth]
+
     changepassword
     createsuperuser
 
 [consortial_billing]
+
     fetch_fixer_ex_rates
 
 [contenttypes]
+
     remove_stale_contenttypes
 
 [cron]
+
     execute_cron_tasks
     send_digest_emails
     send_reminders
 
 [debug_toolbar]
+
     debugsqlshell
 
 [django]
+
     check
     compilemessages
     createcachetable
@@ -44,19 +50,23 @@ Janeway has numerous [Custom Management Commands](https://docs.djangoproject.com
     testserver
 
 [metrics]
+
     accesses_to_historic
     process_crossref_events
     reload_access_dump
 
 [sessions]
+
     clearsessions
 
 [staticfiles]
+
     collectstatic
     findstatic
     runserver
 
 [utils]
+
     alter_domains
     backup
     build_assets
