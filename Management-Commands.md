@@ -1,17 +1,8 @@
 Janeway has numerous [Custom Management Commands](https://docs.djangoproject.com/en/1.11/howto/custom-management-commands/), here we will list them and give information about how to use them and what they do.
 
-[auth]
-
-    changepassword
-    createsuperuser
-
 [consortial_billing]
 
     fetch_fixer_ex_rates
-
-[contenttypes]
-
-    remove_stale_contenttypes
 
 [cron]
 
@@ -19,51 +10,11 @@ Janeway has numerous [Custom Management Commands](https://docs.djangoproject.com
     send_digest_emails
     send_reminders
 
-[debug_toolbar]
-
-    debugsqlshell
-
-[django]
-
-    check
-    compilemessages
-    createcachetable
-    dbshell
-    diffsettings
-    dumpdata
-    flush
-    inspectdb
-    loaddata
-    makemessages
-    makemigrations
-    migrate
-    sendtestemail
-    shell
-    showmigrations
-    sqlflush
-    sqlmigrate
-    sqlsequencereset
-    squashmigrations
-    startapp
-    startproject
-    test
-    testserver
-
 [metrics]
 
     accesses_to_historic
     process_crossref_events
     reload_access_dump
-
-[sessions]
-
-    clearsessions
-
-[staticfiles]
-
-    collectstatic
-    findstatic
-    runserver
 
 [utils]
 
@@ -116,8 +67,17 @@ Janeway has numerous [Custom Management Commands](https://docs.djangoproject.com
     update_emails
     update_render_galleys
 
-
 ### alter_domains
 * Location: /src/utils/management/commands/
 * Usage: python3 manage.py alter_domains journal_code (optional)
 * Purpose: This management command allows you to change the domains of any journal or the press and syncs this with the sites app.
+
+### backup
+* Location: /src/utils/management/commands/
+* Usage: python3 manage.py backup
+* Purpose: Provides a full dump of the database and file structure in a zip file, inside src/temp/
+
+### backup
+* Location: /src/utils/management/commands/
+* Usage: python3 manage.py backup
+* Purpose: Provides a full dump of the database and file structure in a zip file, inside src/temp/
