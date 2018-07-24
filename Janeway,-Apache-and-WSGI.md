@@ -47,7 +47,7 @@ add the following:
         </Directory>
 
         WSGIApplicationGroup %{GLOBAL}
-        WSGIScriptAlias / /path/to/janeway/src/wsgi.py
+        WSGIScriptAlias / /path/to/janeway/src/core/wsgi.py
         WSGIDaemonProcess janeway python-path=/path/to/.virtualenvs/janeway/lib/python3.5/site-packages
         <Location />
         WSGIProcessGroup janeway
