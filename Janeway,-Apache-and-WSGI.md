@@ -50,10 +50,9 @@ add the following:
         WSGIApplicationGroup %{GLOBAL}
         WSGIScriptAlias / /path/to/janeway/src/core/wsgi.py
         WSGIDaemonProcess janeway python-path=/path/to/.virtualenvs/janeway/lib/python3.5/site-packages
-        <Location />
         WSGIProcessGroup janeway
-        </Location>
-        <Directory /path/to/janeway/src/>
+
+        <Directory /path/to/janeway/src/core/>
                 <Files wsgi.py>
                         Require all granted
                 </Files>
