@@ -72,7 +72,7 @@ add the following:
 ```
 You may have to disable 000-default.conf as we want janeway.conf to be the default and pick up domains.
 
-`a2dissite 000-default`
+`a2dissite 000-default && a2ensite 000-janeway.conf`
 
 Then we need to edit the wsgi.py:
 
