@@ -8,4 +8,6 @@ Our import system will use this to login to OJS and scrape information from the 
 
 2. Before importing any articles we need to setup accounts for users, we can use the import_jms_user command for this. From janeway/src/ run:
 
-```python3 manage.py import_jms_users janeway_journal_code https://path.ofojs.journal/code/ ~/path/to/auth.json```
+```
+python3 manage.py import_jms_users janeway_journal_code https://path.ofojs.journal/code/ ~/path/to/auth.json
+```
