@@ -13,3 +13,11 @@ Our import system will use this to login to OJS and scrape information from the 
 ```
 python3 manage.py import_jms_users janeway_journal_code https://path.ofojs.journal/code/ ~/path/to/auth.json
 ```
+
+3. Next we can import published articles utilising the OAI feed:
+
+```
+python3 manage.py scrape_oai https://path.ofojs.journal/code/oai/feed/path/ journal_id user_id
+```
+
+The journal_id is the id of the journal to import these articles to and the user_id is the ID of the user who will be the "owner" of these article records.
