@@ -21,3 +21,9 @@ python3 manage.py scrape_oai https://path.ofojs.journal/code/oai/feed/path/ jour
 ```
 
 The journal_id is the id of the journal to import these articles to and the user_id is the ID of the user who will be the "owner" of these article records.
+
+4. Next we utilise the [ojs-janeway](https://github.com/BirkbeckCTP/ojs-janeway) plugin to import articles in review and in editing. The command for review is:
+
+```
+python3 manage.py up_import_review_article journal_code https://path.ofojs.journal/code/ ~/path/to/auth.json
+```
