@@ -49,7 +49,7 @@ add the following:
 
         WSGIApplicationGroup %{GLOBAL}
         WSGIScriptAlias / /path/to/janeway/src/core/wsgi.py
-        WSGIDaemonProcess janeway python-path=/path/to/.virtualenvs/janeway/lib/python3.5/site-packages
+       WSGIDaemonProcess janeway python-home=/path/to/virtualenvironment python-path=/path/to/janeway/src
         WSGIProcessGroup janeway
 
         <Directory /path/to/janeway/src/core/>
@@ -70,7 +70,10 @@ add the following:
         CustomLog ${APACHE_LOG_DIR}/janeway.log vhost_combined env=!loopback
 </VirtualHost>
 ```
-**NOTE: If you are using a different version of Debian/Ubuntu/etc the default Python version may not be 3.5 so ensure you check this.**
+**NOTES: 
+ - If you are using a different version of Debian/Ubuntu/etc the default Python version may not be 3.5 so ensure you check this.**
+ - `/path/to/janeway` refers to the path were the janeway source has been cloned. e.g.: `/home/$USER/git/janeway`
+ - `/path/to/virtualenvironment` refers to the virtualenvironment in which the janeway requirements have been installed. e.g.: `/home/$USER/.viertualenvs/janeway`
 
 You may have to disable 000-default.conf as we want janeway.conf to be the default and pick up domains.
 
