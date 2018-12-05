@@ -49,7 +49,7 @@ add the following:
 
         WSGIApplicationGroup %{GLOBAL}
         WSGIScriptAlias / /path/to/janeway/src/core/wsgi.py
-       WSGIDaemonProcess janeway python-home=/path/to/virtualenvironment python-path=/path/to/janeway/src
+        WSGIDaemonProcess janeway python-home=/path/to/virtualenvironment python-path=/path/to/janeway/src
         WSGIProcessGroup janeway
 
         <Directory /path/to/janeway/src/core/>
