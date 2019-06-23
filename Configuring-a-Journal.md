@@ -24,7 +24,7 @@ When you first install a journal you will be taken to a page called "Next Steps"
 - [[Review Settings|Review-Settings]]
 - [[Crossref Settings|Crossref]]
 - [[Crosscheck Settings|Similarity-Check]]
-- All Settings - A simple listing of every setting available in Janeway
+- All Settings - A listing of every setting available in Janeway
 
 #### Managers
 - [[Content Manager|Content-Manager]]

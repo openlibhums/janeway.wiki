@@ -23,7 +23,7 @@ The Templates setting is a list of dictionaries that do a couple of things:
 * TEMPLATES documentation: https://docs.djangoproject.com/en/1.11/ref/settings/#templates
 
 #### Settings Export
-This list allows us to export settings from settings.py into templates so these variables are available to use easily.
+This list allows us to export settings from settings.py into templates so these variables are available to use in templates.
 
 This project is maintained by Jakub Roztocil - https://github.com/jakubroztocil
 
@@ -145,7 +145,7 @@ Recaptcha (v2) is a system used to stop bots from submitting form data to your s
 
 * Google's Recaptcha Admin page: https://www.google.com/recaptcha/admin#list
 
-All you need to do is add a label, select reCAPTCHA V2 and add a list of domains you will use it with. If you have already added reCAPTCHA you can just supplement an existing domain list with the new ones you require.
+All you need to do is add a label, select reCAPTCHA V2 and add a list of domains you will use it with. If you have already added reCAPTCHA you can supplement an existing domain list with the new ones you require.
 
 ```angular2html
 CAPTCHA_TYPE = 'select a value'  # should be either simple_math or recaptcha to enable captcha fields
