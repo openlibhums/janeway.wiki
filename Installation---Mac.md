@@ -18,3 +18,10 @@ after, run `source ~/.profile` or `source ~/.bash_rc`.
 7. Clone janeway ```git clone https://github.com/BirkbeckCTP/janeway.git```
 8. Move into the janeway dir ```cd janeway``` and install requirements ```pip3 install -r requirements.txt```
 9. Follow normal installation process from here.
+
+If you run into an error installing mysqlclient you may need to run the following:
+
+```
+export PATH="/usr/local/opt/mysql-client/bin:$PATH"
+export LIBRARY_PATH="$LIBRARY_PATH:/usr/local/opt/openssl/lib/"
+```
