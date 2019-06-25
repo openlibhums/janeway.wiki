@@ -2,7 +2,7 @@
 
 1. Install Homebrew (https://brew.sh/).
 2. Use Homebrew to install python (`brew install python3`). Brew will put Python in `/usr/local/bin`.
-3. Use Brew to install system requirements: ```brew install libjpeg zlib```. If using Mysql, You should run ```brew install libjpeg zlib mysql```
+3. Use Brew to install system requirements: ```brew install libjpeg zlib git```. If using Mysql, You should run ```brew install libjpeg zlib git mysql```
 4. Install virtualenvwrapper (`pip3 install virtualenvwrapper`)
 5. Add virtualenvrwapper to source by editing .profile or .bash_rc:
 ```
