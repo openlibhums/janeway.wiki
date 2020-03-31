@@ -1,4 +1,4 @@
-NB: this documentation is out of date as noted in issue 1485 (https://github.com/BirkbeckCTP/janeway/issues/1485). ORCID integration is being updated in a work package being completed by CDL.
+**NB: this documentation is out of date as noted in issue 1485 (https://github.com/BirkbeckCTP/janeway/issues/1485). ORCID integration is being updated in a work package being completed by CDL.**
 
 Currently Janeway's only ORCiD operation is login, though in the future we hope to be able to allow authors to link papers directly to their ORCiD account from within Janeway.
 
