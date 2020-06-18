@@ -1,3 +1,9 @@
+# Read the Docs
+We have moved our documentation over to Read the Docs. Checkout the [latest version](https://janeway.readthedocs.io/en/latest/).
+
+This instructions held on this wiki are deprecated and will soon be removed.
+
+
 # Janeway - A Modern Journal Management System
 
 **Project Lead** - Martin Paul Eve, Professor of Literature, Technology and Publishing at Birkbeck, University of London
