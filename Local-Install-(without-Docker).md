@@ -22,4 +22,5 @@ DATABASES = {
     }
 }
 ```
+8. For this example I setup a database called janeway, added a user called janeway and set its password as janeway.
 
